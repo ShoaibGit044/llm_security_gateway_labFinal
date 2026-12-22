@@ -1,13 +1,10 @@
-<<<<<<< HEAD
-# llm_security_gateway_labFinal
-=======
 # Robust Multilingual LLM Security Gateway
 
 **Course:** Artificial Intelligence (CSC 262) — Lab Final  
 **Student:** Muhammad Shoaib Ahmed | FA24-BCS-044 | BCS-4A  
 **Instructor:** Tooba Tehreem | COMSATS University Islamabad, Wah Campus  
 **Demo Video:** [YouTube Link Here]  
-**GitHub:** [Your GitHub Repo Link Here]
+**GitHub:** https://github.com/ShoaibGit044/llm_security_gateway_labFinal
 
 ---
 
@@ -323,4 +320,4 @@ and dataset entries are original work. External libraries (FastAPI,
 Presidio, scikit-learn, langdetect) are properly credited in references.
 The report was written in the student's own words to comply with the
 course's 20% AI-content policy.
->>>>>>> a48f8bf (Initial commit to new repository)
+
