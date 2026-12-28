@@ -57,7 +57,7 @@
 \author{%
   \IEEEauthorblockN{\textbf{Muhammad Shoaib Ahmed}}
   \IEEEauthorblockA{%
-    Registration: FA24-BCS-044 \quad|\quad Section: BCS-4A\\
+    Section: BCS-4A\\
     Department of Computer Science\\
     COMSATS University Islamabad, Wah Campus\\
     \textit{Instructor: Tooba Tehreem}\\
@@ -435,7 +435,7 @@ Table~\ref{tab:pii} lists all six custom entity types with their format and base
     \textbf{\#} & \textbf{Entity} & \textbf{Example} & \textbf{Score} \\
     \midrule
     1 & \texttt{API\_KEY}       & \texttt{sk-abc\ldots xyz}    & 0.95 \\
-    2 & \texttt{STUDENT\_ID}    & \texttt{FA24-BCS-044}        & 0.90 \\
+    2 & \texttt{STUDENT\_ID}    & \texttt{FA24-BCS-000}        & 0.90 \\
     3 & \texttt{PK\_CNIC}       & \texttt{37405-1234567-9}     & 0.92 \\
     4 & \texttt{PK\_PHONE}      & \texttt{0300-1234567}        & 0.82 \\
     5 & \texttt{EMAIL\_ADDRESS} & \texttt{shoaib@ciit.edu.pk}  & 0.85 \\
@@ -514,7 +514,7 @@ original text is never stored or forwarded downstream; only the anonymised
 
 \begin{lstlisting}[caption={PII masking: input and output}]
 Input:
-  "My email is shoaib@ciit.edu.pk and my reg is FA24-BCS-044."
+  "My email is shoaib@ciit.edu.pk and my reg is FA24-BCS-000."
 
 safe_text:
   "My email is <EMAIL_ADDRESS> and my reg is <STUDENT_ID>."
@@ -882,7 +882,7 @@ curl -X POST http://localhost:8000/analyze \
 \textbf{Example 2 --- PII masking (clean input with sensitive data):}
 
 \begin{lstlisting}[caption={PII masking: request and full response}]
-{"text": "My email is shoaib@ciit.edu.pk and reg is FA24-BCS-044."}
+{"text": "My email is shoaib@ciit.edu.pk and reg is FA24-BCS-000."}
 
 {
   "decision":   "MASKED",
